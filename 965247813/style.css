@@ -23,3 +23,6 @@
 
 /* Standalone founder pages: no outbound navigation or preview controls. */
 .hero-actions{gap:0}header{justify-content:flex-start}footer{justify-content:space-between}.identity h2{max-width:100%}
+
+/* Keep rotated decorative orbits inside the mobile art frame. */
+@media(max-width:800px){.hero-art{overflow-x:clip;overflow-clip-margin:12px}}
